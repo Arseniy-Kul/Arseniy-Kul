@@ -8,10 +8,10 @@ SQL • Python • Excel
 - Telegram: @arsuxaaa  
 
 ## Portfolio
+- **SQL/Tableu product cases GA4** → `ecommerce-product-analytics`
 - **E-commerce (Olist): Cohorts + RFM + delivery quality** → `product-analytics-olist`
 - **Game analytics: retention + A/B (χ²)** → `game-analytics-retention-ab`
 - **Survey analytics: EFA + clustering + logreg** → `survey-analytics-migrants`
-- **SQL product cases** → `sql-product-cases`
 <!--
 **Arseniy-Kul/Arseniy-Kul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
